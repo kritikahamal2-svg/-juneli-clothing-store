@@ -1,0 +1,6 @@
+{
+  "name": "kri .clo — Modern Classic Womenswear",
+  "description": "High-end modern classic womenswear brand featuring tailored wool blazers, silk pieces, cashmere knits, and editorial lookbooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

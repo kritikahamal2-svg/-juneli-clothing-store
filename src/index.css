@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory-base: #F9F8F3;
+  --color-deep-charcoal: #1A1A1A;
+  --color-true-black: #000000;
+  --color-accent-burgundy: #4A0E0E;
+  --color-accent-burgundy-hover: #380a0a;
+  --color-soft-grey: #E5E5E5;
+  --color-secondary: #5F5E5E;
+  --color-surface-container: #EEEEEE;
+  --color-surface-container-low: #F4F3F3;
+  --color-surface-container-high: #E8E8E8;
+  
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-headline-md: "Playfair Display", Georgia, serif;
+  --font-display-lg: "Playfair Display", Georgia, serif;
+  --font-body-md: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory-base);
+    color: var(--color-deep-charcoal);
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Custom scrollbar and animations */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Sharp aesthetic */
+* {
+  border-radius: 0px !important;
+}
+
+/* Specific pill or badge exceptions if needed */
+.rounded-circle {
+  border-radius: 9999px !important;
+}
+
+.hover-underline-anim {
+  position: relative;
+  display: inline-block;
+}
+.hover-underline-anim::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 1px;
+  bottom: 0;
+  left: 0;
+  background-color: currentColor;
+  transform-origin: bottom right;
+  transition: transform 0.3s cubic-bezier(0.86, 0, 0.07, 1);
+}
+.hover-underline-anim:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
